@@ -29,7 +29,7 @@ AI가 낸 답이 맞는지 확인하는 방법까지 함께 만드는 **AI Engin
 강의자료로 공부하는 이공계 학습 서비스입니다. AI 튜터가 답보다 힌트를 먼저 줍니다.
 - **맡은 일** 팀에서 기획과 화면 설계를 맡고, AI 튜터를 개발하고 있습니다.
 - `FastAPI` `React` `LLM API`
-- 🔗 [상세 설명](https://sja-03.github.io/formulab.html) (코드는 비공개)
+- 🔗 [상세 설명](https://sja-03.github.io/formulab.html)
 
 <br>
 
