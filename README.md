@@ -11,19 +11,19 @@ AI가 낸 답이 맞는지 확인하는 방법까지 함께 만드는 **AI Engin
 
 ## 🚀 Projects
 
-### [여행 동행 에이전트](https://sja-03.github.io/trip.html) `2026`
+### [여행 동행 에이전트](https://sja-03.github.io/trip.html) 
 친구들의 대화에서 누구의 말이 언제까지 유효한지 가려 기억하고, 여행 계획에 쓰는 에이전트입니다.
 - **맡은 일** 팀장으로 지금 쓸 기억을 가려내는 메모리와 평가 도구를 만들었습니다.
 - **결과** 조건을 지킨 여행 계획이 85.3%에서 95.3%로 늘었습니다. (프로필 기억 방식과 비교, 합성 데이터 150개 요청을 3회 실행한 평균)
 - `Python` `LLM API` `React Native`
 
-### [RoomFit](https://sja-03.github.io/roomfit.html) `2026`
+### [RoomFit](https://sja-03.github.io/roomfit.html) 
 스캔한 방의 가구를 말로 옮기는 3D 편집기입니다. AI는 말뜻을 읽고, 겹치는지는 서버 규칙이 확인합니다.
 - **맡은 일** 팀장으로 말로 한 요청을 배치 확인까지 잇는 구조를 설계했습니다.
 - **결과** AI·SW중심대학 디지털 경진대회 우수상, 인기상
 - `Spring Boot` `PostgreSQL` `React` `TypeScript` `Three.js`
 
-### [FORMULAB](https://sja-03.github.io/formulab.html) `2026.11 – 개발 중`
+### [FORMULAB](https://sja-03.github.io/formulab.html) 
 강의자료로 공부하는 이공계 학습 서비스입니다. AI 튜터가 답보다 힌트를 먼저 줍니다.
 - **맡은 일** 팀에서 기획과 화면 설계를 맡고, AI 튜터를 개발하고 있습니다.
 - `FastAPI` `React` `LLM API`
