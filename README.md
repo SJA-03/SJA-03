@@ -15,7 +15,7 @@ AI가 낸 답이 맞는지 확인하는 방법까지 함께 만드는 **AI Engin
 친구들의 대화에서 누구의 말이 언제까지 유효한지 가려 기억하고, 여행 계획에 쓰는 에이전트입니다.
 - **맡은 일** 팀장으로 지금 쓸 기억을 가려내는 메모리와 평가 도구를 만들었습니다.
 - **결과** 조건을 지킨 여행 계획이 85.3%에서 95.3%로 늘었습니다. (프로필 기억 방식과 비교, 합성 데이터 150개 요청을 3회 실행한 평균)
-- `Python` `LLM API` `React Native`
+- `Python` `FastAPI` `LLM API` `React Native`
 - 🔗 [상세 설명](https://sja-03.github.io/trip.html) · [GitHub](https://github.com/Agents-KHU)
 
 ### [RoomFit](https://sja-03.github.io/roomfit.html) 
