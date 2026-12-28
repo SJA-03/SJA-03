@@ -22,7 +22,7 @@ AI가 낸 답이 맞는지 확인하는 방법까지 함께 만드는 **AI Engin
 스캔한 방의 가구를 말로 옮기는 3D 편집기입니다. AI는 말뜻을 읽고, 겹치는지는 서버 규칙이 확인합니다.
 - **맡은 일** 팀장으로 말로 한 요청을 배치 확인까지 잇는 구조를 설계했습니다.
 - **결과** AI·SW중심대학 디지털 경진대회 우수상, 인기상
-- `Spring Boot` `PostgreSQL` `React` `TypeScript` `Three.js`
+- `Spring Boot` `PostgreSQL` `LLM API` `React` `TypeScript` `Three.js`
 - 🔗 [상세 설명](https://sja-03.github.io/roomfit.html) · [GitHub](https://github.com/Roomfit-AI)
 
 ### [FORMULAB](https://sja-03.github.io/formulab.html) 
