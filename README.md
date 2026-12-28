@@ -1,44 +1,63 @@
-# Hi, I'm Jeongan Shin 👋
+# 안녕하세요, 신정안입니다 👋
 
-AI student exploring different fields through projects and experimentation.
-My current research interests include **AI reasoning**, particularly **test-time scaling** and **multi-agent systems**.
+AI가 낸 답이 맞는지 확인하는 방법까지 함께 만드는 **AI Engineer**가 되려고 합니다.  
+틀린 답을 하나씩 들여다보고, 원인에 맞게 고쳐 왔습니다.
 
-- 🎓 3rd-year AI major at **Kyung Hee University**
-- 🔍 Going beyond implementation through **evaluation and experimentation**
+- 🎓 경희대학교 인공지능학과 (3학년 2학기 수료)
+- 🔍 요즘 하는 일: LLM 에이전트의 메모리와 평가, 여행 일정 생성, AI 튜터
+- 🌐 포트폴리오: **[sja-03.github.io](https://sja-03.github.io)**
+
+<br>
+
+## 🚀 Projects
+
+### [여행 동행 에이전트](https://sja-03.github.io/trip.html) `2026`
+친구들의 대화에서 누구의 말이 언제까지 유효한지 가려 기억하고, 여행 계획에 쓰는 에이전트입니다.
+- **맡은 일** 팀장으로 지금 쓸 기억을 가려내는 메모리와 평가 도구를 만들었습니다.
+- **결과** 조건을 지킨 여행 계획이 85.3%에서 95.3%로 늘었습니다. (프로필 기억 방식과 비교, 합성 데이터 150개 요청을 3회 실행한 평균)
+- `Python` `LLM API` `React Native`
+
+### [RoomFit](https://sja-03.github.io/roomfit.html) `2026`
+스캔한 방의 가구를 말로 옮기는 3D 편집기입니다. AI는 말뜻을 읽고, 겹치는지는 서버 규칙이 확인합니다.
+- **맡은 일** 팀장으로 말로 한 요청을 배치 확인까지 잇는 구조를 설계했습니다.
+- **결과** AI·SW중심대학 디지털 경진대회 우수상, 인기상
+- `Spring Boot` `PostgreSQL` `React` `TypeScript` `Three.js`
+
+### [FORMULAB](https://sja-03.github.io/formulab.html) `2026.11 – 개발 중`
+강의자료로 공부하는 이공계 학습 서비스입니다. AI 튜터가 답보다 힌트를 먼저 줍니다.
+- **맡은 일** 팀에서 기획과 화면 설계를 맡고, AI 튜터를 개발하고 있습니다.
+- `FastAPI` `React` `LLM API`
 
 <br>
 
 ## 🏆 Awards
 
-| Date | Competition | Award |
+| 날짜 | 대회 | 수상 |
 | :--- | :--- | :--- |
-| **2023.10** | <sub>Kyung Hee Univ.</sub> Khuthon (Hackathon) | 🥉 3rd Place |
-| **2023.11** | <sub>Kyung Hee Univ.</sub> SW Festival | 🎖️ Junior Award(Best among Underclassmen) |
-| **2023.12** | <sub>Kyung Hee Univ.</sub> AI+대학교육 (Ideathon) | 🥈 2nd Place |
-| **2026.05** | <sub>Kyung Hee Univ. × Upstage</sub> ICAC 2026 (AI Challenge) | 🏅 Special Award |
-| **2026.08** | <sub>AIㆍSW중심대학협의회</sub> 2026 AI·SW중심대학 디지털 경진대회 | 🥉 3rd Place & 🏅 People’s Choice Award |
+| **2026.08** | AI·SW중심대학 디지털 경진대회 SW부문 (RoomFit) | 우수상, 인기상 |
+| **2026.05** | ICAC 2026 <sub>경희대 × Upstage</sub> | 특별상 |
+| **2023.12** | 'AI와 대학교육' 에세이 공모전 <sub>경희대</sub> | 최우수상 |
+| **2023.11** | KHUTHON <sub>경희대</sub> | 우수상 |
+| **2023.11** | SW페스티벌 <sub>경희대</sub> | Junior상 |
 
 <br>
 
 ## 📜 Patent
 
-**더치페이로 인한 입/출금 내역 정리 정산 방법을 제공하는 가계부 시스템**
-
-**Granted Korean Patent No. 10-3028365** · Registered **Sep 30, 2026**  
-Application No. 10-2024-0003456 · Filed Jan 9, 2024  
-Inventor & Patentee: **Jeongan Shin**
+**더치페이로 인한 입/출금 내역 정리 정산 방법을 제공하는 가계부 시스템**  
+특허 제10-3028365호 · 2024.01.09 출원, 2026.09.30 등록 · 발명자·특허권자 신정안
 
 <br>
 
 ## ☁️ Experience
 
-- **D.COM**, Education Lead & Intranet PM `(2026 – )`
-- **LG Aimers 9th**, LLM Application & Hackathon `(Jun 2026 – Sep 2026)`
-- **KHUDA 9th**, AI Engineer Track `(Mar 2026 – Jul 2026)`
-- **2026 Jeju Global Space Forum**, Climate & Energy Tech Track `(Feb 2026)`
-- **포유디지탈**, SI사업팀 Intern `(Oct 2025 – Dec 2025)`
-- **UMC 5th**, Web / React Track `(Sep 2023 – Feb 2024)`
-- **KHUDA 2nd**, Computer Vision Track `(Aug 2022 – Feb 2023)`
+- **D.COM** 교육부장, 인트라넷 PM `2026.03 – 2026.12`
+- **LG Aimers 9기** 수료 `2026.06 – 2026.09`
+- **KHUDA 9기** AI Engineering 트랙 `2026.03 – 2026.07`
+- **Jeju Global Space Forum 2026** Climate & Energy Tech 트랙 `2026.02`
+- **포유디지탈** SI사업팀 PM 보조 인턴 `2025.10 – 2025.12`
+- **UMC 5기** Web/React 트랙 `2023.09 – 2024.02`
+- **KHUDA 2기** Computer Vision 트랙 `2022.08 – 2023.02`
 
 <br>
 
@@ -46,7 +65,7 @@ Inventor & Patentee: **Jeongan Shin**
 
 ### Languages
 
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=black"> <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=C%2B%2B&logoColor=white">
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=TypeScript&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=black"> <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=C%2B%2B&logoColor=white">
 
 ### AI
 
@@ -54,7 +73,7 @@ Inventor & Patentee: **Jeongan Shin**
 
 ### Backend
 
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=FastAPI&logoColor=white">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=FastAPI&logoColor=white"> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=SpringBoot&logoColor=white">
 
 ### Frontend
 
@@ -62,8 +81,9 @@ Inventor & Patentee: **Jeongan Shin**
 
 <br>
 
-## 📫 Contact Me
-Email: jashin0607@gmail.com
+## 📫 Contact
+
+jashin0607@gmail.com
 
 <br>
 
